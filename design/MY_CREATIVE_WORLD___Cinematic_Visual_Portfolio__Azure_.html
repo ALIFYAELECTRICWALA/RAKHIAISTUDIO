@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MY CREATIVE WORLD — IDEAS INTO VISUAL STORIES</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#0EA5E9",
+            "primary-container": "#38BDF8",
+            "on-primary": "#FFFFFF",
+            "on-primary-fixed": "#FFFFFF",
+            "secondary": "#1E3A8A",
+            "surface": "#FFFFFF",
+            "surface-container": "#FFFFFF",
+            "surface-container-low": "#F8FAFC",
+            "surface-container-lowest": "#F8FAFC",
+            "on-surface": "#0F172A",
+            "on-surface-variant": "#475569",
+            "outline-variant": "#E2E8F0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "2rem",
+            "space-xs": "0.25rem",
+            "space-xl": "4rem",
+            "margin": "3rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "title-md": [
+              "Inter"
+            ],
+            "headline-md": [
+              "Playfair Display"
+            ],
+            "label-sm": [
+              "Inter"
+            ],
+            "body-lg": [
+              "Inter"
+            ],
+            "body-md": [
+              "Inter"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "title-lg": [
+              "Inter"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ]
+          },
+          "fontSize": {
+            "title-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "letterSpacing": "0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-md": [
+              "32px",
+              {
+                "lineHeight": "38px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.1em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "letterSpacing": "0.005em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "48px",
+              {
+                "lineHeight": "54px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg-mobile": [
+              "40px",
+              {
+                "lineHeight": "46px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "title-lg": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "0em",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg": [
+              "64px",
+              {
+                "lineHeight": "70px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg-mobile": [
+              "32px",
+              {
+                "lineHeight": "38px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "24px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "-0.005em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .project-card {
+      transition: opacity 0.35s ease, transform 0.35s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .project-card.is-hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-[#FFFFFF] text-[#0F172A] font-body-md text-body-md antialiased selection:bg-[#0EA5E9] selection:text-white min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-[#FFFFFF]/95 backdrop-blur-md border-b border-slate-200">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-margin py-space-md">
+<a class="font-headline-sm text-headline-sm text-[#0F172A] tracking-tight font-bold" href="#">
+        MY CREATIVE WORLD
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg border-b-2 pb-1 transition-colors duration-200 text-[#0369A1] border-[#0369A1]" href="#work">Work</a>
+<a class="font-label-lg text-label-lg text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#reels">Reels</a>
+<a class="font-label-lg text-label-lg text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#studio">Studio</a>
+<a class="font-label-lg text-label-lg text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs text-white font-label-lg text-label-lg px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95 shadow-sm bg-[#0369A1] hover:bg-[#0284C7]" id="watch-reel-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span>Watch Reel</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 md:px-margin py-space-xl">
+<!-- Header & Intro -->
+<section class="mb-space-xl max-w-4xl">
+<p class="font-label-lg text-label-lg tracking-widest mb-space-sm font-semibold text-[#0369A1]">
+        IDEAS INTO VISUAL STORIES
+      </p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-[#0F172A] mb-space-md">
+        MY CREATIVE WORLD
+      </h1>
+<p class="font-body-lg text-body-lg text-slate-600 max-w-2xl mb-space-lg text-[#0369A1]">
+        A private screening room for cinematic AI filmmaking, luxury brand commercials, high-impact visual effects, and modern creator storytelling.
+      </p>
+<!-- Notice Badge -->
+<div class="inline-flex items-center gap-space-sm bg-[#F8FAFC] border border-slate-200 rounded-lg px-space-md py-space-sm">
+<span class="material-symbols-outlined text-[18px] shrink-0 text-[#0369A1]">info</span>
+<span class="font-label-sm text-label-sm text-slate-600">
+          Illustrative Portfolio — Sample AI-generated concepts shown as placeholders, ready to be replaced with original client work.
+        </span>
+</div>
+</section>
+<!-- Interactive Category Filter Bar -->
+<section class="mb-space-lg" id="work">
+<div aria-label="Portfolio categories" class="flex flex-wrap items-center gap-space-sm" id="filter-bar" role="tablist">
+<button class="filter-btn active font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border text-white transition-all duration-200 active:scale-95 shadow-sm bg-[#0369A1] border-[#0369A1]" data-filter="All" type="button">
+          All
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="AI Filmmaking" type="button">
+          AI Filmmaking
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="UGC Advertisements" type="button">
+          UGC Advertisements
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="Brand Films &amp; Product Ads" type="button">
+          Brand Films &amp; Product Ads
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="VFX &amp; Visual Effects" type="button">
+          VFX &amp; Visual Effects
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="Micro Dramas" type="button">
+          Micro Dramas
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="YouTube Content Creation" type="button">
+          YouTube Content Creation
+        </button>
+<button class="filter-btn font-label-lg text-label-lg px-space-md py-space-sm rounded-lg border border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-[#0EA5E9] hover:text-[#0F172A] transition-all duration-200 active:scale-95" data-filter="AI Filmmaking Education" type="button">
+          AI Filmmaking Education
+        </button>
+</div>
+</section>
+<!-- Responsive 16:9 Visual Portfolio Grid -->
+<section aria-label="Portfolio Projects">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="portfolio-grid">
+<!-- 1. AI Filmmaking -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="AI Filmmaking" data-description="Futuristic sci-fi short film exploring first contact through anamorphic AI cinematography." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuD_oYRkE0NotHz6HH5s71WlpwXvftp97bPa-Eo6GOcp_aiuq7ot2wFyuBTJ8Z-yqsySSzEBnvTnQutdPl6i67pUkNxPuAbaF9pL_c3y3EwL18DZPAoRuezPuk6jgSSpkTlLpgSSb_F6NJ_gkuDSmlGFG4KeSkzL_sIfzXIXf9I5R_J8fbQmWYLMn1WBfJd-2zH2K9N_ycTbjvv4mqfpvYuNkOajBsD9WYacFNArz-2R" data-title="The Monolith Protocol">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="The Monolith Protocol" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_oYRkE0NotHz6HH5s71WlpwXvftp97bPa-Eo6GOcp_aiuq7ot2wFyuBTJ8Z-yqsySSzEBnvTnQutdPl6i67pUkNxPuAbaF9pL_c3y3EwL18DZPAoRuezPuk6jgSSpkTlLpgSSb_F6NJ_gkuDSmlGFG4KeSkzL_sIfzXIXf9I5R_J8fbQmWYLMn1WBfJd-2zH2K9N_ycTbjvv4mqfpvYuNkOajBsD9WYacFNArz-2R">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">AI Filmmaking</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">The Monolith Protocol</h2>
+<p class="font-body-md text-body-md text-slate-600">Futuristic sci-fi short film exploring first contact through anamorphic AI cinematography.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 2. UGC Advertisements -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="UGC Advertisements" data-description="Authentic lifestyle UGC skincare campaign filmed in a sunlit minimalist studio." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuAHH-6__N696_l68rcBHpqyd1SBvVeVWHxYKgNBjlOiLGo0XkS2yVG26f3fUOEMBC5w_23hncGSEcBFf5v2xBlF3VkJTRV3JTZXVBRuwxQBbTWRUxHawEQ0kisa0DtLH8_lpPnwd8Rdx2hd2w36NL_2tW62axIqophUD7m7m-LkyF7z8p9_RisQiTDHwPIbFcnTQeLyiwYiQs_uVkF_46jKgucYc_S0ZxfOWm5t16oa" data-title="Aura Botanicals — Creator Review">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Aura Botanicals — Creator Review" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHH-6__N696_l68rcBHpqyd1SBvVeVWHxYKgNBjlOiLGo0XkS2yVG26f3fUOEMBC5w_23hncGSEcBFf5v2xBlF3VkJTRV3JTZXVBRuwxQBbTWRUxHawEQ0kisa0DtLH8_lpPnwd8Rdx2hd2w36NL_2tW62axIqophUD7m7m-LkyF7z8p9_RisQiTDHwPIbFcnTQeLyiwYiQs_uVkF_46jKgucYc_S0ZxfOWm5t16oa">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">UGC Advertisements</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Aura Botanicals — Creator Review</h2>
+<p class="font-body-md text-body-md text-slate-600">Authentic lifestyle UGC skincare campaign filmed in a sunlit minimalist studio.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 3. Brand Films & Product Ads -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="Brand Films &amp; Product Ads" data-description="Luxury perfume commercial photography with sculpted obsidian lighting and gold rim highlights." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuCBbsxU-t0Pjt6ERs_De9EAvruJeS1VaRVSV3_eFdWnyk2WHe6LkFKrEST40nJViHst6QbiN4KQ1mixTkgWgJ4Un-dKDKpi4Jy9rzXcT3vXCTgnSJ592NYJYLtqcJ7hWE_1qOT4RDO0L2aya4fJ6-6Uxnv6SHaEF7qePQ_ozOm5322ptCKW0SYnp5NiLM1o1Q7rRp31zt0KvguOL2q7LmUNDwFli5FNporSOioK8tp5" data-title="Aurélia Nuit Ambrée">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Aurélia Nuit Ambrée" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBbsxU-t0Pjt6ERs_De9EAvruJeS1VaRVSV3_eFdWnyk2WHe6LkFKrEST40nJViHst6QbiN4KQ1mixTkgWgJ4Un-dKDKpi4Jy9rzXcT3vXCTgnSJ592NYJYLtqcJ7hWE_1qOT4RDO0L2aya4fJ6-6Uxnv6SHaEF7qePQ_ozOm5322ptCKW0SYnp5NiLM1o1Q7rRp31zt0KvguOL2q7LmUNDwFli5FNporSOioK8tp5">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">Brand Films &amp; Product Ads</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Aurélia Nuit Ambrée</h2>
+<p class="font-body-md text-body-md text-slate-600">Luxury perfume commercial photography with sculpted obsidian lighting and gold rim highlights.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 4. VFX & Visual Effects -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="VFX &amp; Visual Effects" data-description="Blockbuster fantasy environment compositing with volumetric light rays and energy portals." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuClACObSkx2JQIm5ka-LuuPuZiknM-xDSHvN7CVZLXN6_cwWukkc5Upz-PHbn7ynBpVpYSrtM33mmcLZ9p5U_Ez3vixEY9Pmpsfn3FrXkEurVAaWESY-0lWzUfSLkbuBzte6FICyJiieykFNcfrmfHuxTc0YJEnj1WyZk8bDjGxZuarXDjODrJWD07Lm8jbhhKrV7e-PvSpNNsLan5ZrDYt1O7XPatxeHwi5Q_lMw8X" data-title="Citadel of Aether">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Citadel of Aether" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClACObSkx2JQIm5ka-LuuPuZiknM-xDSHvN7CVZLXN6_cwWukkc5Upz-PHbn7ynBpVpYSrtM33mmcLZ9p5U_Ez3vixEY9Pmpsfn3FrXkEurVAaWESY-0lWzUfSLkbuBzte6FICyJiieykFNcfrmfHuxTc0YJEnj1WyZk8bDjGxZuarXDjODrJWD07Lm8jbhhKrV7e-PvSpNNsLan5ZrDYt1O7XPatxeHwi5Q_lMw8X">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">VFX &amp; Visual Effects</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Citadel of Aether</h2>
+<p class="font-body-md text-body-md text-slate-600">Blockbuster fantasy environment compositing with volumetric light rays and energy portals.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 5. Micro Dramas -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="Micro Dramas" data-description="Emotional micro-drama still captured in rain-slicked film noir lighting." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuAILY2hYDiw7NDpBCnIbfNcxmQbJYQ6l-WEHtuCvOxdKOiqjeVwZKP1z2xh4oud_1e-nQa2DIDCDDhMSBU7de14a8d0b-rP9QFP3WV-o2I2BjQiD59LcSXmedhCKpYsM0d_fmXGYtqvsszNDSqRgj8__fGuV5PnFqIOWtLJmXSC_IrqsoW0Uw-Z6Iq8eadgMeWVr-7ZRqLZ1RwSKi_XBAfJP6tnpgDQGlD0bvCwk1br" data-title="Midnight on Rue Saint-Honoré">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Midnight on Rue Saint-Honoré" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAILY2hYDiw7NDpBCnIbfNcxmQbJYQ6l-WEHtuCvOxdKOiqjeVwZKP1z2xh4oud_1e-nQa2DIDCDDhMSBU7de14a8d0b-rP9QFP3WV-o2I2BjQiD59LcSXmedhCKpYsM0d_fmXGYtqvsszNDSqRgj8__fGuV5PnFqIOWtLJmXSC_IrqsoW0Uw-Z6Iq8eadgMeWVr-7ZRqLZ1RwSKi_XBAfJP6tnpgDQGlD0bvCwk1br">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">Micro Dramas</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Midnight on Rue Saint-Honoré</h2>
+<p class="font-body-md text-body-md text-slate-600">Emotional micro-drama still captured in rain-slicked film noir lighting.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 6. YouTube Content Creation -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="YouTube Content Creation" data-description="High-retention YouTube production workflow with cinema rig and practical gold lighting." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuAgDidWWtF8g3vSyoZapX03q6YmXneEO6JGjXL_gZ2McBQC4beaQn8LWxsbLNBXSjjtItP77Ehhf3HUKCGXIVNxcqnZgjL0hTOUcva5AC-aWnbLD-WBCG8h6DpCSA4eSmI3nF1cNy5af2Q2cj7dNl4LNsXuonJ_suh6bZkWKQyAMg603i9LBEgbFqapuYZv2d5NP45IK1HYBnbB7WjQtE-BYFRmn2XH-GCLNxWY96_0" data-title="Director's Desk — Studio Setup">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Director's Desk — Studio Setup" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgDidWWtF8g3vSyoZapX03q6YmXneEO6JGjXL_gZ2McBQC4beaQn8LWxsbLNBXSjjtItP77Ehhf3HUKCGXIVNxcqnZgjL0hTOUcva5AC-aWnbLD-WBCG8h6DpCSA4eSmI3nF1cNy5af2Q2cj7dNl4LNsXuonJ_suh6bZkWKQyAMg603i9LBEgbFqapuYZv2d5NP45IK1HYBnbB7WjQtE-BYFRmn2XH-GCLNxWY96_0">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">YouTube Content Creation</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Director's Desk — Studio Setup</h2>
+<p class="font-body-md text-body-md text-slate-600">High-retention YouTube production workflow with cinema rig and practical gold lighting.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 7. AI Filmmaking Education -->
+<article class="project-card group bg-[#FFFFFF] border border-slate-200 hover:border-[#0EA5E9] shadow-sm hover:shadow-md rounded-xl overflow-hidden flex flex-col" data-category="AI Filmmaking Education" data-description="Hands-on AI filmmaking and color grading mentorship in a dual-monitor creative lab." data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuD9yAFeYmji_dgRLj9JXlhbcOXGPdfzM-lMTOjfcVZcIVfNrzqDG2Vo4UaCqrYY7vgBAVC2himGl-EpIYDnV4VGe8CyYweSOWqPcfcF0vsKTXdJiBr3s637LS3z9rP07ybtB-GkZyn4y0_fBB4lOTT7h_4sKh0fYG3Oi8akq5gG8yJJ1P6opsRbvbcO5tFYz8ID_ebr1tDjhd6T-dFCmGNV43fOsZosnBktlCQfxuWM" data-title="Next-Gen Cinema Workshop">
+<div class="relative aspect-video w-full overflow-hidden cursor-pointer open-lightbox">
+<img alt="Next-Gen Cinema Workshop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9yAFeYmji_dgRLj9JXlhbcOXGPdfzM-lMTOjfcVZcIVfNrzqDG2Vo4UaCqrYY7vgBAVC2himGl-EpIYDnV4VGe8CyYweSOWqPcfcF0vsKTXdJiBr3s637LS3z9rP07ybtB-GkZyn4y0_fBB4lOTT7h_4sKh0fYG3Oi8akq5gG8yJJ1P6opsRbvbcO5tFYz8ID_ebr1tDjhd6T-dFCmGNV43fOsZosnBktlCQfxuWM">
+<div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-sm border border-[#0EA5E9]/40 font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm text-[#0369A1]">
+              Sample Concept
+            </span>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]">AI Filmmaking Education</p>
+<h2 class="font-headline-sm text-headline-sm text-[#0F172A] mb-space-xs">Next-Gen Cinema Workshop</h2>
+<p class="font-body-md text-body-md text-slate-600">Hands-on AI filmmaking and color grading mentorship in a dual-monitor creative lab.</p>
+</div>
+<div>
+<button class="open-lightbox inline-flex items-center gap-space-xs font-label-lg text-label-lg text-[#0F172A] border border-[#0EA5E9]/50 hover:bg-[#0EA5E9]/10 hover:border-[#0EA5E9] px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#0369A1]">play_circle</span>
+<span>Watch Project</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-[#F8FAFC] border-t border-slate-200 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-margin py-space-lg gap-space-md">
+<p class="font-body-md text-body-md text-slate-600">
+        © 2025 My Creative World Studio. All rights reserved.
+      </p>
+<div class="flex items-center gap-space-lg">
+<a class="font-label-sm text-label-sm text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#showreel">Showreel</a>
+<a class="font-label-sm text-label-sm text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#credits">Credits</a>
+<a class="font-label-sm text-label-sm text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#press">Press</a>
+<a class="font-label-sm text-label-sm text-slate-600 hover:text-[#0EA5E9] transition-colors duration-200" href="#contact">Contact</a>
+</div>
+</div>
+</footer>
+<!-- Full-Screen Lightbox Modal -->
+<div aria-labelledby="lightbox-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0F172A]/80 backdrop-blur-md p-4 md:p-space-xl" id="lightbox-modal" role="dialog">
+<div class="relative w-full max-w-5xl bg-[#FFFFFF] border border-slate-200 rounded-xl overflow-hidden shadow-2xl">
+<button aria-label="Close modal" class="absolute top-4 right-4 z-10 inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#FFFFFF]/90 border border-slate-200 text-[#0F172A] hover:text-[#0EA5E9] hover:border-[#0EA5E9] transition-colors duration-200 shadow-sm" id="lightbox-close" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="aspect-video w-full bg-[#0F172A]">
+<img alt="" class="w-full h-full object-cover" id="lightbox-image" src="">
+</div>
+<div class="p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-[#FFFFFF]">
+<div>
+<p class="font-label-sm text-label-sm font-semibold mb-1 text-[#0369A1]" id="lightbox-category"></p>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-space-xs" id="lightbox-title"></h3>
+<p class="font-body-md text-body-md text-slate-600 max-w-2xl" id="lightbox-description"></p>
+</div>
+<span class="inline-flex items-center self-start md:self-center bg-[#F8FAFC] border border-[#0EA5E9]/40 font-label-sm text-label-sm px-3 py-1.5 rounded-full shrink-0 text-[#0369A1]">
+          Sample Concept
+        </span>
+</div>
+</div>
+</div>
+<script>
+    (function () {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+      const modal = document.getElementById('lightbox-modal');
+      const modalClose = document.getElementById('lightbox-close');
+      const modalImage = document.getElementById('lightbox-image');
+      const modalCategory = document.getElementById('lightbox-category');
+      const modalTitle = document.getElementById('lightbox-title');
+      const modalDescription = document.getElementById('lightbox-description');
+      const watchReelBtn = document.getElementById('watch-reel-btn');
+
+      // Category filtering
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-[#0EA5E9]', 'text-white', 'border-[#0EA5E9]', 'shadow-sm');
+            b.classList.add('bg-[#F8FAFC]', 'text-slate-600', 'border-slate-200');
+          });
+          btn.classList.remove('bg-[#F8FAFC]', 'text-slate-600', 'border-slate-200');
+          btn.classList.add('bg-[#0EA5E9]', 'text-white', 'border-[#0EA5E9]', 'shadow-sm');
+
+          projectCards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            if (selected === 'All' || category === selected) {
+              card.classList.remove('is-hidden');
+            } else {
+              card.classList.add('is-hidden');
+            }
+          });
+        });
+      });
+
+      // Lightbox open
+      function openLightbox(category, title, description, imageSrc) {
+        modalCategory.textContent = category;
+        modalTitle.textContent = title;
+        modalDescription.textContent = description;
+        modalImage.src = imageSrc;
+        modalImage.alt = title;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.open-lightbox').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const card = trigger.closest('.project-card');
+          if (!card) return;
+          openLightbox(
+            card.getAttribute('data-category'),
+            card.getAttribute('data-title'),
+            card.getAttribute('data-description'),
+            card.getAttribute('data-image')
+          );
+        });
+      });
+
+      if (watchReelBtn) {
+        watchReelBtn.addEventListener('click', () => {
+          const firstCard = projectCards[0];
+          if (firstCard) {
+            openLightbox(
+              firstCard.getAttribute('data-category'),
+              firstCard.getAttribute('data-title'),
+              firstCard.getAttribute('data-description'),
+              firstCard.getAttribute('data-image')
+            );
+          }
+        });
+      }
+
+      modalClose.addEventListener('click', closeLightbox);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

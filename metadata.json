@@ -1,0 +1,6 @@
+{
+  "name": "MY CREATIVE WORLD",
+  "description": "Cinematic AI filmmaking studio, visual portfolio, digital filmmaking tools, commercial production services, and booking portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

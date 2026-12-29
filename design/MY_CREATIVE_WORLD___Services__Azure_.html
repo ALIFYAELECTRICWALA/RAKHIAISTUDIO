@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Studio Services — MY CREATIVE WORLD</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-fixed": "#dce1ff",
+          "on-secondary": "#ffffff",
+          "on-primary-fixed": "#001e2f",
+          "error": "#ba1a1a",
+          "surface-container": "#eaedff",
+          "on-tertiary-container": "#4d2b00",
+          "error-container": "#ffdad6",
+          "inverse-on-surface": "#eef0ff",
+          "surface-bright": "#faf8ff",
+          "on-primary-fixed-variant": "#004c6e",
+          "outline-variant": "#bec8d2",
+          "tertiary-fixed-dim": "#ffb86e",
+          "on-error-container": "#93000a",
+          "secondary": "#4059aa",
+          "inverse-primary": "#89ceff",
+          "on-primary-container": "#003751",
+          "on-tertiary-fixed-variant": "#693c00",
+          "surface-variant": "#dae2fd",
+          "tertiary-container": "#de8712",
+          "primary-fixed-dim": "#89ceff",
+          "on-error": "#ffffff",
+          "on-surface-variant": "#3e4850",
+          "primary-fixed": "#c9e6ff",
+          "on-tertiary-fixed": "#2c1600",
+          "tertiary": "#8a5100",
+          "secondary-container": "#8fa7fe",
+          "on-secondary-fixed-variant": "#264191",
+          "secondary-fixed-dim": "#b6c4ff",
+          "inverse-surface": "#283044",
+          "surface-container-highest": "#dae2fd",
+          "outline": "#6e7881",
+          "on-primary": "#ffffff",
+          "on-secondary-container": "#1d3989",
+          "on-background": "#131b2e",
+          "tertiary-fixed": "#ffdcbd",
+          "on-surface": "#131b2e",
+          "on-tertiary": "#ffffff",
+          "surface-container-high": "#e2e7ff",
+          "primary": "#006591",
+          "background": "#faf8ff",
+          "surface-container-low": "#f2f3ff",
+          "surface": "#faf8ff",
+          "surface-tint": "#006591",
+          "primary-container": "#0ea5e9",
+          "surface-dim": "#d2d9f4",
+          "surface-container-lowest": "#ffffff",
+          "on-secondary-fixed": "#00164e"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "gutter": "1.5rem",
+          "space-lg": "2rem",
+          "space-xs": "0.25rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "margin": "3rem",
+          "space-xl": "4rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "title-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "display-lg-mobile": [
+            "Playfair Display"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "display-lg": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "title-lg": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "22px",
+            {
+              "lineHeight": "30px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md border-b border-outline-variant/40">
+<nav class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-md">
+<a class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold hover:text-primary transition-colors duration-200" href="#">
+        MY CREATIVE WORLD
+      </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Work</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Reels</a>
+<a class="font-label-lg text-label-lg text-primary border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200 active:scale-95" href="#" style="color: rgb(0, 76, 110);">Studio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-primary transition-all duration-200 active:scale-95 flex items-center gap-2 shadow-sm bg-primary" onclick="openModal('reel')">
+<span class="material-symbols-outlined text-[18px]" data-icon="play_arrow">play_arrow</span>
+<span>Watch Reel</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="flex-1">
+<section class="w-full max-w-7xl mx-auto px-5 md:px-margin pt-16 pb-12 md:pt-24 md:pb-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<div class="lg:col-span-8">
+<p class="font-label-lg text-label-lg text-primary mb-4" style="color: rgb(0, 76, 110);">STUDIO SERVICES</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+            Crafted for Brands, Creators &amp; Filmmakers
+          </h1>
+</div>
+<div class="lg:col-span-4 lg:pb-2">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            End-to-end cinematic production uniting classical directing, generative AI pipelines, and bespoke post-production for luxury campaigns and episodic storytelling.
+          </p>
+</div>
+</div>
+</section>
+<section class="w-full max-w-7xl mx-auto px-5 md:px-margin pb-space-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter">
+<article class="lg:col-span-7 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dramatic wide-angle cinematic film still of a lone futuristic traveler standing on a rain-slicked obsidian rooftop overlooking a neon-amber cyberpunk metropolis at night. Warm champagne-gold volumetric light cuts through atmospheric mist, creating high-contrast editorial minimalism with deep charcoal shadows and glowing metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBJKEOBJ7ivyKU_rjySGyPRxk1pG0nkghMjKIwizemZ5vOFr-yZauFu0wiknT4g3ZPQwdvd8iCd2Hzdw23q4knYQxOqKA17RlOMLgqJ75v_6PImrBct28VSJA7aOV6znbTg6CxAu2R2VjoyeQHndChGlXlC9atOZc9-7VqbscX4qStpEFFwBEKbX2IzBpT7XNfr3kb37IEalzUDg5lQUdnKeSHUnr4Vf9C3UOv3QZL">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              GENERATIVE CINEMA
+            </span>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                AI Filmmaking &amp; Concept Trailers
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Full-scale pitch trailers, proof-of-concept shorts, and world-building visuals combining custom-trained AI models, consistent character pipelines, and theatrical sound design.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">4K MASTER • SOUND DESIGN • PITCH DECK</span>
+<button class="bg-transparent border border-primary/40 text-primary hover:bg-primary/10 hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 flex items-center gap-2" onclick="openModal('AI Filmmaking &amp; Concept Trailers')" style="color: rgb(0, 76, 110);">
+<span>Watch Project</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-5 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An intimate, high-fashion editorial portrait of a charismatic creator in a dimly lit luxury apartment studio, illuminated by warm champagne-gold key lighting and soft ambient shadows. Shot on 35mm anamorphic lens with shallow depth of field, rich obsidian tones, and refined cinematic grain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1uqNMu-_zEKE9X8CCZgUPfQ5VVfXxvzMPWNJ5hj5w4q8A9Es6eRqChe3iB8ySG9QyYApXhE5RdktJ4X0JD9HY2g_YaMZuRte-RAr18_HaZvHAIqJ6VOyY0J65WJ_0ZD9vhAjFuKDJwdmpOpUGtkWbAFXOOeNfLKZ31PU4XkZ0WUPe97Cs9IH47AATzG8LK4gKEThMe7rkDw4xruMDB5bWGRLWZyN4wIOjUYblrCxl">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              SOCIAL CAMPAIGNS
+            </span>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                UGC Advertisements &amp; Creator Campaigns
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                High-converting, story-driven vertical and widescreen ad suites engineered for modern social algorithms without sacrificing luxury brand aesthetics.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">9:16 &amp; 16:9 • HOOK VARIATIONS</span>
+<button class="text-on-primary hover:bg-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 shadow-sm bg-primary" onclick="openModal('UGC Advertisements &amp; Creator Campaigns')">
+                Book Service
+              </button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-4 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A macro luxury commercial still of a sculptural gold and obsidian glass perfume bottle resting on dark volcanic stone. Dramatic rim lighting in warm champagne-gold highlights the liquid reflections against a velvety pitch-black background, evoking timeless editorial elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoJOp_Ec1_JLWIEGl0vI621rm03644d0QDh-QsGyt6zr9Lmuj5tijQ7LA74RbPHzUrQ1KFkypZR8L9-0Mo253rtG7daMpyf8JQp--QfnesNMDRILFVTvqys_PuD2wQ_V8V6bSUp3EbAWVSzCXLn9WaaZZBVK-ldjEjVyiOjc5BMy2mBU_9IOpNEi-ZMApoNRfNfpzIiYrT750u5TCS0AOzqagswtwypy4fonKTzOrI">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              COMMERCIAL
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                Brand Films &amp; Luxury Product Commercials
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Bespoke hero films and tactile product macro cinematography crafted for fashion houses, horology, automotive, and fragrance labels.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">HERO FILM • CUTDOWNS</span>
+<button class="bg-transparent border border-primary/40 text-primary hover:bg-primary/10 hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 flex items-center gap-2" onclick="openModal('Brand Films &amp; Luxury Product Commercials')" style="color: rgb(0, 76, 110);">
+<span>Watch Project</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-4 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic VFX compositing breakdown scene showing swirling golden embers, volumetric smoke, and digital particle simulations suspended in a dark obsidian soundstage. Crisp metallic reflections and atmospheric depth create a moody, high-budget sci-fi visual aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiZ85wkEYoVonEwwa6BCAbALMvlqkkKKPisZ_uEM0t8pHnzhvsIoMdrkDMy6KUuMVhYcWZUD-uDw00qU0KbCz0ARriLIFuS-bKNiaICRCszSV_guLYlALqjPGuaxZ4QTQYzboMfVuu_no9GaRG5srMtNND9gTp9ZOZUfnm07ZY2_ildSDXtRylppSIanuwmnjIMj2WKcJeCOfliBhjNKJ6Z5zboDQtRFtdTawq-7Aa">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              POST &amp; VFX
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                VFX, Digital Compositing &amp; Atmospheric Effects
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Seamless set extensions, particle simulations, clean-up, and atmospheric enhancement that elevate live-action plates into theatrical spectacles.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">NUKE • HOUDINI • EXR</span>
+<button class="bg-transparent border border-primary/40 text-primary hover:bg-primary/10 hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 flex items-center gap-2" onclick="openModal('VFX, Digital Compositing &amp; Atmospheric Effects')" style="color: rgb(0, 76, 110);">
+<span>Watch Project</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-4 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A moody two-shot cinematic frame from a neo-noir micro drama, featuring two silhouettes conversing inside a vintage mahogany and brass train compartment at night. Warm tungsten and champagne-gold practical lamps cast dramatic chiaroscuro shadows across their faces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC55HEdFLCPk110fVxbAOR5QRqG-uTOLidg6UtXHp00CXF_sfiO9UCp9HPYh4PnEwGoPPan7ZO79KVgu-Un6WFy-wm9enK29G4j_SFZY0GNSoRKxFAwpxJVqNEv-LwOQXIE407OjQSCKtHhyrkm6vE37PczEP19Un5rPGCEKur4pNG5tf8CWpcpTg3b9XfOpTv9MFAUra6AtBMJauj9cW69iA986SOV3uM3P_GUUDh">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              EPISODIC
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                Micro Dramas &amp; Episodic Storytelling
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Serialized, cliffhanger-driven narrative arcs designed for vertical streaming platforms and branded anthology series.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">SCRIPT TO SCREEN • 10–30 EPS</span>
+<button class="text-on-primary hover:bg-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 shadow-sm bg-primary" onclick="openModal('Micro Dramas &amp; Episodic Storytelling')">
+                Book Service
+              </button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-6 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, dark-mode cinema studio set featuring a filmmaker seated at a calibrated color-grading and camera rig desk. Multiple widescreen monitors glow softly in a pitch-black room accented with warm champagne-gold LED practicals and acoustic charcoal panels." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR9KyUY42KE471HbrKrGkTt3mKzuZGUjSdMvNgvvVSHbF1NeJHKBXzQOtYWJerdLslDPm16BG6kJGBBmA5caIwzVxzMWEoTfGw5320MZB-0EIpd-Yf5xrzzp1tSGndosShKMGn6wBCPPiMWjS0Fnk2Ky2GTLeAbZz0Ul_BWcUHlmxqwP74OxnEvq5ZUaxzfGBdwNQPX3AZxY_SQVC2j1hiLvDU6JNuGcUz4gWG2kxh">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              CREATOR STUDIO
+            </span>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                YouTube Content Creation &amp; Studio Production
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Documentary-grade long-form video essays, studio podcasts, and flagship channel productions with cinema-camera lighting, pacing, and retention editing.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">4K MULTI-CAM • THUMBNAIL DIRECTION</span>
+<button class="bg-transparent border border-primary/40 text-primary hover:bg-primary/10 hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 flex items-center gap-2" onclick="openModal('YouTube Content Creation &amp; Studio Production')" style="color: rgb(0, 76, 110);">
+<span>Watch Project</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</article>
+<article class="lg:col-span-6 group bg-surface-container-lowest rounded-xl border border-outline-variant/60 hover:border-primary/60 shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 flex flex-col">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An atmospheric private screening room and creative workshop where a director mentors filmmakers in front of a luminous widescreen projection. Deep obsidian seating, subtle brass architectural details, and warm golden light from the projector beam create an inspiring editorial mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIfkTdwIFnZdiZFd5quAfuULJGwR5auE_xFNNY3eQz5gDEaQ9gsmQDsvFDGUIkggmG0cL0mloQpzCnpZOQ-TpvDZp43aSvwnmUeawYDU1W5lo9Ehdu3hrQxvA19T10zL1zCn149kOGKSSHDNv1FL_e1godX4latKyj_jJP4dcK7oMS3h8TcBZTCB36VRP0A40WgVKH_eqplAj5kda9sbU1899N_sNnaD-jycxnMbZ9">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/20 via-transparent to-transparent"></div>
+<span class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md border border-primary/30 text-primary font-label-sm text-label-sm px-3 py-1 rounded-lg shadow-sm" style="color: rgb(0, 76, 110);">
+              MENTORSHIP
+            </span>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors duration-200 mb-3">
+                AI Filmmaking Education &amp; Mentorship
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Private 1-on-1 directorial coaching, agency workshops, and hands-on curriculum covering prompt cinematography, LoRA consistency, and post-production workflows.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<span class="font-label-sm text-label-sm text-outline">1-ON-1 COHORT • AGENCY TRAINING</span>
+<button class="text-on-primary hover:bg-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200 active:scale-95 shadow-sm bg-primary" onclick="openModal('AI Filmmaking Education &amp; Mentorship')">
+                Book Service
+              </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="w-full bg-surface-container-low py-space-xl border-t border-outline-variant/40">
+<div class="max-w-7xl mx-auto px-5 md:px-margin">
+<div class="mb-12">
+<p class="font-label-lg text-label-lg text-primary mb-3" style="color: rgb(0, 76, 110);">THE WORKFLOW</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Production Process
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-6 flex flex-col justify-between gap-6 shadow-sm hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary" style="color: rgb(0, 76, 110);">01</span>
+<span class="material-symbols-outlined text-primary/70" data-icon="edit_note">edit_note</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Concept &amp; Script</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Narrative architecture, visual lookbooks, shot lists, and directorial treatments tailored to your brand voice.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-6 flex flex-col justify-between gap-6 shadow-sm hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary" style="color: rgb(0, 76, 110);">02</span>
+<span class="material-symbols-outlined text-primary/70" data-icon="videocam">videocam</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">AI &amp; Live Production</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Hybrid principal photography, generative scene synthesis, and controlled lighting for cohesive cinematic plates.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-6 flex flex-col justify-between gap-6 shadow-sm hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary" style="color: rgb(0, 76, 110);">03</span>
+<span class="material-symbols-outlined text-primary/70" data-icon="palette">palette</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Color &amp; VFX</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Filmic DaVinci Resolve color grading, digital compositing, atmospheric depth, and bespoke spatial sound design.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-6 flex flex-col justify-between gap-6 shadow-sm hover:border-primary/50 transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary" style="color: rgb(0, 76, 110);">04</span>
+<span class="material-symbols-outlined text-primary/70" data-icon="movie">movie</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Final Delivery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Multi-aspect theatrical masters, social cutdowns, and archival project files ready for global launch.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/40">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-lg gap-space-md">
+<div class="flex flex-col md:flex-row items-center gap-4">
+<span class="font-headline-sm text-headline-sm text-on-surface">MY CREATIVE WORLD</span>
+<span class="font-body-md text-body-md text-on-surface-variant">© 2025 My Creative World Studio. All rights reserved.</span>
+</div>
+<div class="flex items-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Showreel</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Credits</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Press</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-sm p-4" id="screening-modal">
+<div class="bg-surface-container-lowest border border-outline-variant/60 shadow-xl rounded-xl max-w-xl w-full p-6 md:p-8 relative">
+<button class="absolute top-5 right-5 text-on-surface-variant hover:text-primary transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<p class="font-label-sm text-label-sm text-primary mb-2" style="color: rgb(0, 76, 110);">PRIVATE SCREENING &amp; INQUIRY</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3" id="modal-title">Studio Inquiry</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+        Share your project brief or request access to our private screening room for this discipline.
+      </p>
+<form class="space-y-4" onsubmit="event.preventDefault(); closeModal();">
+<div>
+<input class="w-full bg-surface-container-low border border-outline-variant/60 rounded-lg px-4 py-3 text-on-surface placeholder-outline font-body-md text-body-md focus:outline-none focus:border-primary" placeholder="Your Name or Production Company" required="" type="text">
+</div>
+<div>
+<input class="w-full bg-surface-container-low border border-outline-variant/60 rounded-lg px-4 py-3 text-on-surface placeholder-outline font-body-md text-body-md focus:outline-none focus:border-primary" placeholder="Email Address" required="" type="email">
+</div>
+<div>
+<textarea class="w-full bg-surface-container-low border border-outline-variant/60 rounded-lg px-4 py-3 text-on-surface placeholder-outline font-body-md text-body-md focus:outline-none focus:border-primary" placeholder="Project scope, timeline, or screening request..." rows="3"></textarea>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="bg-transparent border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-all duration-200" onclick="closeModal()" type="button">
+            Cancel
+          </button>
+<button class="text-on-primary hover:bg-primary font-label-lg text-label-lg px-6 py-2.5 rounded-lg transition-all duration-200 active:scale-95 shadow-sm bg-primary" type="submit">
+            Send Request
+          </button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    function openModal(title) {
+      const modal = document.getElementById('screening-modal');
+      const modalTitle = document.getElementById('modal-title');
+      modalTitle.textContent = title === 'reel' ? '2025 Studio Showreel' : title;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('screening-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>

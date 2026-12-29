@@ -1,0 +1,307 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Contact — MY CREATIVE WORLD</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#655000",
+            "surface-container-lowest": "#0e0e12",
+            "on-tertiary-fixed": "#00174b",
+            "primary-fixed-dim": "#e9c349",
+            "secondary-fixed": "#ffe08a",
+            "on-error": "#690005",
+            "surface": "#131317",
+            "tertiary": "#bfcdff",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-background": "#e4e1e7",
+            "inverse-surface": "#e4e1e7",
+            "secondary": "#e2c46d",
+            "surface-bright": "#39393d",
+            "on-tertiary-fixed-variant": "#27438a",
+            "on-tertiary": "#082b72",
+            "on-secondary-fixed": "#241a00",
+            "error-container": "#93000a",
+            "on-primary-container": "#554300",
+            "surface-container-highest": "#353439",
+            "on-secondary-fixed-variant": "#584400",
+            "on-secondary": "#3d2f00",
+            "on-surface-variant": "#d0c5af",
+            "surface-container": "#1f1f23",
+            "surface-dim": "#131317",
+            "inverse-primary": "#735c00",
+            "on-primary-fixed": "#241a00",
+            "outline": "#99907c",
+            "tertiary-container": "#97b0ff",
+            "primary-fixed": "#ffe088",
+            "background": "#131317",
+            "on-surface": "#e4e1e7",
+            "primary-container": "#d4af37",
+            "surface-variant": "#353439",
+            "on-primary": "#3c2f00",
+            "surface-container-low": "#1b1b1f",
+            "on-primary-fixed-variant": "#574500",
+            "outline-variant": "#4d4635",
+            "on-tertiary-container": "#254188",
+            "primary": "#f2ca50",
+            "surface-container-high": "#2a292e",
+            "inverse-on-surface": "#303034",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#dbe1ff",
+            "secondary-fixed-dim": "#e2c46d",
+            "on-secondary-container": "#e2c36d",
+            "surface-tint": "#e9c349",
+            "error": "#ffb4ab"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "space-md": "1rem",
+            "space-lg": "2rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "margin": "3rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-md": ["Playfair Display"],
+            "title-lg": ["Inter"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-md": ["Inter"],
+            "display-lg": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "title-md": ["Inter"]
+          },
+          "fontSize": {
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "display-lg": ["64px", { "lineHeight": "70px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "display-lg-mobile": ["40px", { "lineHeight": "46px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="w-full bg-surface-container-low dark:bg-surface-container-low sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-5 md:px-margin py-space-md">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight font-bold" href="#">
+        MY CREATIVE WORLD
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Work</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Reels</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Studio</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-primary border-b-2 border-primary pb-1 hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-space-md">
+<button class="inline-flex items-center gap-space-sm bg-primary-container text-on-primary-fixed hover:bg-primary font-label-lg text-label-lg px-space-md py-space-sm rounded-lg transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>Watch Reel</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-5 md:px-margin py-space-lg md:py-space-xl">
+<!-- Editorial Header -->
+<section class="mb-space-lg md:mb-space-xl max-w-3xl">
+<p class="font-label-lg text-label-lg text-primary mb-space-sm">START A PROJECT</p>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-space-md">
+        Let's Bring Your Visual Story to Life
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+        Whether you are commissioning a flagship brand film, an AI-assisted commercial campaign, or an episodic micro drama, our studio is ready to collaborate.
+      </p>
+</section>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter md:gap-space-lg items-start">
+<!-- Left Column: Project Inquiry Form -->
+<section class="lg:col-span-7 bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-lg md:p-space-xl">
+<form class="space-y-space-md" id="inquiry-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="name">Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline/60 font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200" id="name" name="name" placeholder="Elena Vance" required="" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="email">Email</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline/60 font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200" id="email" name="email" placeholder="elena@maisonlumiere.com" required="" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="company">Company / Brand</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline/60 font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200" id="company" name="company" placeholder="Maison Lumière" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="service">Service Interest</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200" id="service" name="service" required="">
+<option disabled="" selected="" value="">Select a discipline</option>
+<option value="AI Filmmaking">AI Filmmaking</option>
+<option value="Brand Film">Brand Film</option>
+<option value="UGC Ads">UGC Ads</option>
+<option value="VFX">VFX</option>
+<option value="Micro Drama">Micro Drama</option>
+<option value="YouTube">YouTube</option>
+<option value="Education">Education</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="budget">Budget Range</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200" id="budget" name="budget" required="">
+<option disabled="" selected="" value="">Estimated production budget</option>
+<option value="$10k – $25k">$10k – $25k</option>
+<option value="$25k – $50k">$25k – $50k</option>
+<option value="$50k – $100k">$50k – $100k</option>
+<option value="$100k+">$100k+</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-space-xs" for="brief">Project Brief</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline/60 font-body-md text-body-md rounded-lg px-space-md py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-200 resize-y" id="brief" name="brief" placeholder="Share your vision, timeline, deliverables, and creative references..." required="" rows="5"></textarea>
+</div>
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<button class="inline-flex items-center justify-center gap-space-sm bg-primary-container text-on-primary-fixed hover:bg-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-all duration-200 active:scale-95" type="submit">
+<span>Send Inquiry</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<span class="font-label-sm text-label-sm text-outline">NDA-ready upon request</span>
+</div>
+</form>
+<!-- Confirmation State -->
+<div class="hidden py-space-xl text-center space-y-space-md" id="inquiry-confirmation">
+<div class="w-12 h-12 rounded-full bg-primary-container/15 border border-primary/40 flex items-center justify-center mx-auto text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="check">check</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Inquiry Received</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mx-auto">
+            Thank you for reaching out. Our executive producer will review your brief and respond within 24 hours.
+          </p>
+<button class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors duration-200" id="reset-form-btn" type="button">
+<span>Send another inquiry</span>
+</button>
+</div>
+</section>
+<!-- Right Column: Studio Contact Details & Discovery Call -->
+<aside class="lg:col-span-5 space-y-space-lg">
+<!-- Studio Contact Details Card -->
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-lg space-y-space-md">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Studio Contact</h2>
+<span class="font-label-sm text-label-sm text-primary bg-surface-container px-space-sm py-space-xs rounded border border-outline-variant/40">OPEN FOR Q2</span>
+</div>
+<div class="space-y-space-md"><div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="mail">mail</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Direct Email</p>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors duration-200" href="mailto:amazingapp12345678@gmail.com">amazingapp12345678@gmail.com</a>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="call">call</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Phone / WhatsApp</p>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors duration-200" href="tel:+919136590052">+91 91365 90052</a>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="location_on">location_on</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Studio Location</p>
+<p class="font-body-md text-body-md text-on-surface">Mumbai, Maharashtra, India</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="alternate_email">alternate_email</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Instagram</p>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors duration-200" href="https://www.instagram.com/alifya_electricwala/" target="_blank" rel="noopener noreferrer">@alifya_electricwala</a>
+</div>
+</div></div>
+</div>
+<!-- Book a 15-Min Discovery Call Card -->
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl overflow-hidden group">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An atmospheric, luxury film production studio and private screening room in deep obsidian charcoal tones, illuminated by warm champagne-gold rim lighting. A cinema camera rig and anamorphic lens sit poised in the foreground with soft volumetric light beams cutting through the darkened space, evoking high-contrast editorial minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw8IoEFnDvHGz48gjlWgKsZq_1fEICUz6FIXixv6mrkk-ZZoc0jifrHoEgASAgzfODh9qDhRzy1hPt6Yfj69UcKK4l_rmxph2EWehuwCngKpE04OH6ePTHrV13LwTCBD83B5gQVpVJHIcYBW9Gfq4_CoLBcS0CgtVsnT_nO8U1DLvf4VRybKNZ8yTMz_1nZaxAxGNqt8eqfEw5soF3sOuR9WWvzSQRTQxjuHQOhweY">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+</div>
+<div class="p-space-lg space-y-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Book a 15-Min Discovery Call</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Consult directly with Alifya Electricwala on AI brand films, UGC campaigns, custom digital products, or 1-on-1 AI training.</p>
+</div>
+<a class="inline-flex items-center justify-center gap-space-sm w-full border border-primary/40 text-on-surface hover:bg-primary/10 hover:border-primary font-label-lg text-label-lg px-space-md py-3 rounded-lg transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="calendar_today">calendar_today</span>
+<span>Schedule Call</span>
+</a>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-5 md:px-margin py-space-lg gap-space-md">
+<div class="flex flex-col md:flex-row items-center gap-space-sm md:gap-space-md text-center md:text-left">
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface">MY CREATIVE WORLD</span>
+<span class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">© 2025 My Creative World Studio. All rights reserved.</span>
+</div>
+<nav class="flex flex-wrap justify-center items-center gap-space-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Showreel</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Credits</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Press</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-primary hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Contact</a>
+</nav>
+</div>
+</footer>
+<script>
+    const form = document.getElementById('inquiry-form');
+    const confirmation = document.getElementById('inquiry-confirmation');
+    const resetBtn = document.getElementById('reset-form-btn');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      form.classList.add('hidden');
+      confirmation.classList.remove('hidden');
+    });
+
+    resetBtn.addEventListener('click', function () {
+      form.reset();
+      confirmation.classList.add('hidden');
+      form.classList.remove('hidden');
+    });
+  </script>
+
+
+</body></html>
